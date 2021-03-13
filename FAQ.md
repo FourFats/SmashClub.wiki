@@ -1,4 +1,17 @@
-How to add more than one person to your gang?
+
+## Up to 4 local multi players.
+
+on game start Press L + R to setup your joy-con.
+
+Select play for local multiplayer mode.
+
+in the select player screen, press the direction button on each joy-con to join game.
+
+![](https://github.com/FourFats/SmashClub/blob/main/github-assets/local-multi.jpg)
+
+
+
+## How to add more than one person to your gang?
 
 To have CPU to help in your team, please select the play button in title, this is the offline story mode, and beat at least stage 5.
 not supported in online mode.
@@ -12,5 +25,3 @@ For a single player to have multiple members in the gang first you need to have 
 You control #1 and the others are controlled by CPU. 
 
 ![](https://github.com/FourFats/SmashClub/blob/main/github-assets/teamselect.jpg)
-
-
